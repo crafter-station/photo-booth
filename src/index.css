@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Dark Mode Minimalist Tech Theme */
+@theme {
+  /* Color Palette */
+  --color-deep-black: #0D0D0D;
+  --color-card-black: #1A1A1A;
+  --color-border-gray: #2A2A2A;
+  --color-muted-gray: #6B6B6B;
+  --color-light-gray: #9A9A9A;
+  --color-off-white: #E5E5E5;
+  --color-pure-white: #FFFFFF;
+  --color-accent-green: #22C55E;
+  --color-accent-green-hover: #16A34A;
+}
+
+/* Base styles */
+body {
+  background-color: var(--color-deep-black);
+  color: var(--color-light-gray);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Selection styling */
+::selection {
+  background-color: var(--color-accent-green);
+  color: var(--color-deep-black);
+}
